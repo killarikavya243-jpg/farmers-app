@@ -1,0 +1,9 @@
+
+{
+  "name": "KrishEye - Smart Crop Analysis",
+  "description": "AI-powered plant disease detection and advisory for farmers. Scan crops to get immediate diagnosis and treatment recommendations in multiple languages.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
